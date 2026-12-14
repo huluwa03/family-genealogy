@@ -1,0 +1,6 @@
+{
+  "usersFile": "data/users.md",
+  "surnamesFile": "data/surnames.md",
+  "familiesDir": "data/families",
+  "imagesDir": "data/images"
+}

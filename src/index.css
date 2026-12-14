@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif-cn: "Noto Serif SC", "Songti SC", "SimSun", "STSong", Georgia, serif;
+    --font-sans-cn: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans-cn);
+    background-color: #faf6ef;
+    color: #2c221b;
+  }
+}
+
+.font-heritage {
+  font-family: var(--font-serif-cn);
+}
