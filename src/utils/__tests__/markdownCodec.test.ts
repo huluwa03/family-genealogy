@@ -38,7 +38,9 @@ describe('markdownCodec', () => {
     const family: FamilyData = {
       id: 'testfam',
       name: '测试宗亲谱',
+      surname: '张',
       ancestralHall: '测试堂',
+      generationOrder: '德承明伟崇',
       motto: '诚实守信',
       updatedAt: '2026-12-13',
       intro: '这是家族简介第一行。\n这是第二行。',
@@ -92,7 +94,9 @@ describe('markdownCodec', () => {
 
     expect(parsed.id).toBe('testfam');
     expect(parsed.name).toBe('测试宗亲谱');
+    expect(parsed.surname).toBe('张');
     expect(parsed.ancestralHall).toBe('测试堂');
+    expect(parsed.generationOrder).toBe('德承明伟崇');
     expect(parsed.intro).toBe('这是家族简介第一行。\n这是第二行。');
     expect(parsed.announcements).toEqual(family.announcements);
     expect(parsed.members).toEqual(family.members);

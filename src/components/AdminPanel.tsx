@@ -78,7 +78,9 @@ export const AdminPanel: React.FC = () => {
   const [familyForm, setFamilyForm] = useState({
     id: '',
     name: '',
+    surname: '',
     ancestralHall: '',
+    generationOrder: '',
     motto: '',
     intro: '',
   });
@@ -295,7 +297,9 @@ export const AdminPanel: React.FC = () => {
     setFamilyForm({
       id: '',
       name: '',
+      surname: '',
       ancestralHall: '',
+      generationOrder: '',
       motto: '',
       intro: '',
     });
@@ -307,7 +311,9 @@ export const AdminPanel: React.FC = () => {
     setFamilyForm({
       id: fam.id,
       name: fam.name,
+      surname: fam.surname || '',
       ancestralHall: fam.ancestralHall,
+      generationOrder: fam.generationOrder || '',
       motto: fam.motto,
       intro: fam.intro,
     });
@@ -334,7 +340,9 @@ export const AdminPanel: React.FC = () => {
       const newFamily: FamilyData = {
         id,
         name: familyForm.name.trim(),
+        surname: familyForm.surname.trim(),
         ancestralHall: familyForm.ancestralHall.trim(),
+        generationOrder: familyForm.generationOrder.trim(),
         motto: familyForm.motto.trim(),
         updatedAt: new Date().toISOString().slice(0, 10),
         intro: familyForm.intro.trim() || `${familyForm.name.trim()}电子宗谱档案。`,
@@ -375,7 +383,9 @@ export const AdminPanel: React.FC = () => {
         {
           ...target,
           name: familyForm.name.trim(),
+          surname: familyForm.surname.trim(),
           ancestralHall: familyForm.ancestralHall.trim(),
+          generationOrder: familyForm.generationOrder.trim(),
           motto: familyForm.motto.trim(),
           intro: familyForm.intro.trim(),
         },
@@ -1200,13 +1210,35 @@ export const AdminPanel: React.FC = () => {
                   className="w-full px-3 py-2 rounded-lg border border-[#dfd0ba] bg-white"
                 />
               </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label className="block font-medium mb-1">姓氏</label>
+                  <input
+                    type="text"
+                    placeholder="如：王"
+                    value={familyForm.surname}
+                    onChange={(e) => setFamilyForm((p) => ({ ...p, surname: e.target.value }))}
+                    className="w-full px-3 py-2 rounded-lg border border-[#dfd0ba] bg-white"
+                  />
+                </div>
+                <div>
+                  <label className="block font-medium mb-1">堂号</label>
+                  <input
+                    type="text"
+                    placeholder="如：三槐堂"
+                    value={familyForm.ancestralHall}
+                    onChange={(e) => setFamilyForm((p) => ({ ...p, ancestralHall: e.target.value }))}
+                    className="w-full px-3 py-2 rounded-lg border border-[#dfd0ba] bg-white"
+                  />
+                </div>
+              </div>
               <div>
-                <label className="block font-medium mb-1">堂号</label>
+                <label className="block font-medium mb-1">字辈排行</label>
                 <input
                   type="text"
-                  placeholder="如：三槐堂"
-                  value={familyForm.ancestralHall}
-                  onChange={(e) => setFamilyForm((p) => ({ ...p, ancestralHall: e.target.value }))}
+                  placeholder="如：世德传家远诗书继泽长"
+                  value={familyForm.generationOrder}
+                  onChange={(e) => setFamilyForm((p) => ({ ...p, generationOrder: e.target.value }))}
                   className="w-full px-3 py-2 rounded-lg border border-[#dfd0ba] bg-white"
                 />
               </div>

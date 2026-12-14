@@ -269,8 +269,8 @@ export function parseFamilyMd(fallbackId: string, markdown: string): FamilyData 
   };
 }
 
-function cleanInline(value: string): string {
-  return value.replace(/\r?\n/g, ' ').trim();
+function cleanInline(value?: string): string {
+  return (value ?? '').replace(/\r?\n/g, ' ').trim();
 }
 
 export function serializeFamilyMd(family: FamilyData): string {
