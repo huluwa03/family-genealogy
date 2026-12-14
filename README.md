@@ -69,6 +69,24 @@ http://localhost:5173/
 
 ---
 
+## 页面展示
+
+![image-20261214171608271](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261214171608271.png)
+
+![image-20261214171626984](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261214171626984.png)
+
+![image-20261214171655443](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261214171655443.png)
+
+![image-20261214171720040](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261214171720040.png)
+
+![image-20261214171731149](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261214171731149.png)
+
+![image-20261214171751608](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261214171751608.png)
+
+![image-20261214171816361](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261214171816361.png)
+
+
+
 ## 预设演示账号
 
 项目内置了演示数据（位于 `data/users.md`），登录页面底部也提供了快捷填充按钮，点击即可体验：
